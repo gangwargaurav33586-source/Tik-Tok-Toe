@@ -1,0 +1,97 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #548687;
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+/* Main container */
+.container{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* Game board */
+.game {
+    width: 90vmin;
+    max-width: 400px;
+    aspect-ratio: 1/1;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2vmin;
+}
+
+/* Game boxes */
+.box{
+    border-radius: 1rem;
+    border: none;
+    box-shadow: 0 0 1rem rgba(0, 0, 0, 0.3);
+    font-size: 8vmin;
+    color: #b0413e;
+    background-color: #ffffc7;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+/* Buttons */
+#reset-btn,
+#new-btn{
+    margin-top: 20px;
+    padding: 0.8rem 1.5rem;
+    font-size: 1rem;
+    background-color: #191913;
+    color: #fff;
+    border-radius: 1rem;
+    border: none;
+    cursor: pointer;
+}
+
+/* Message */
+#msg{
+    color: #ffffc7;
+    font-size: 5vmin;
+}
+
+/* Message container */
+.msg-container{
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+/* Hide class */
+.hide{
+    display: none;
+}
+
+/* Small mobile screens */
+@media (max-width: 400px){
+    .game{
+        width: 95vmin;
+    }
+
+    .box{
+        font-size: 10vmin;
+    }
+
+    #reset-btn,
+    #new-btn{
+        font-size: 0.9rem;
+        padding: 0.7rem 1.2rem;
+    }
+}
